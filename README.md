@@ -1,31 +1,84 @@
+<div align="center">
+
 # Mahesh Ravariya
+### Better data. Clearer thinking. Tools that teach.
 
-**AI/ML Engineer | Data Science | Educator**
+**AI / ML · Data Science · Computer Science Education**  
+Mumbai, India · [LinkedIn](https://www.linkedin.com/in/mravariya/) · [Explore my work](https://github.com/mravariya?tab=repositories)
 
-I build machine learning projects and practical learning tools, connecting data science with clear, hands-on computer science education. Based in Mumbai, I teach Cambridge Computer Science (IGCSE, AS and A Level) at Ryan Global School.
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=FACC15)
+![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0F172A?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=F59E0B)
+![Jupyter](https://img.shields.io/badge/Jupyter-0F172A?style=for-the-badge&logo=jupyter&logoColor=F37626)
 
-## Current focus
+</div>
 
-- Developing end-to-end ML workflows, from data exploration to model evaluation and deployment.
-- Building interactive resources for Cambridge Computer Science and classroom learning.
-- Preparing for the January 2027 cohort of the M.Sc. in Data Science & AI at BITS Pilani.
+---
 
-## Selected work
+My work moves between training data, Python notebooks and Cambridge classrooms. I check what a model gets right, build the pieces that help explain why, and turn difficult ideas into things students can try for themselves.
 
-- [Master ML Repo](https://github.com/mravariya/Master-ML-Repo) — end-to-end projects spanning classification, NLP, computer vision and local language models.
-- [Drawing Recognition Model](https://github.com/mravariya/Drawing-Recognition-Model) — deep learning for handwritten characters and drawn shapes, with web deployment exports.
-- [Neural Networks from Scratch](https://github.com/mravariya/Neural-Networks-from-Scratch) — Python implementations exploring neural network fundamentals.
-- [VayuDrishti](https://github.com/mravariya/VayuDrishti) — air-quality forecasting and interactive environmental data exploration.
-- [CS9618](https://github.com/mravariya/CS9618) — Cambridge AS & A Level Computer Science teaching resources.
-- [Computer Science Teaching Tool](https://github.com/mravariya/Computer-Science-Teaching-Tool) — interactive classroom tools for Cambridge IGCSE and A Level.
+## ◈ A few things the work has led to
 
-## Background
+| In the classroom | In operations | In my own learning |
+| :--- | :--- | :--- |
+| **100% A grades** in teaching outcomes at Thakur School of Global Education | **65% fewer errors** through workflow automation at DHL Global Forwarding | **9.48 / 10 CGPA** — B.Voc AI & Data Science, TCET |
+| Students earned **Cambridge Outstanding Learner** recognition, including **Country Top in Computer Science** | Rosters and teams of **20+** at DHL | Data science, computer science teaching and public policy — connected in practice |
 
-- B.Voc in AI & Data Science, TCET, University of Mumbai — CGPA **9.48/10**.
-- Data science program at IIT Guwahati.
-- Previous experience in quality analysis at DHL Global Forwarding, logistics at MLH and operations at Devfolio.
-- Active in SAIBSA, MISA and FOSS United communities.
+## ↗ Currently building · the classroom, in public
 
-## Tech interests
+### [CS9618 →](https://github.com/mravariya/CS9618)
+Cambridge AS & A Level Computer Science teaching resources — the public classroom repository at the centre of my education work.
 
-Python · Machine learning · Data science · Deep learning · Computer science education · Edtech · Open source
+Alongside it: [interactive Cambridge teaching tools](https://github.com/mravariya/Computer-Science-Teaching-Tool), a [pseudocode interpreter](https://github.com/mravariya/pseudocode), and experiments that connect ML fundamentals with usable applications.
+
+## ⌘ Open the projects, not just the résumé
+
+| Project | What is inside |
+| :--- | :--- |
+| [**Neural Networks from Scratch**](https://github.com/mravariya/Neural-Networks-from-Scratch) | MNIST in Python + NumPy: forward passes, backpropagation, training and evaluation, with explanations alongside the code. |
+| [**Drawing Recognition Model**](https://github.com/mravariya/Drawing-Recognition-Model) | A CNN training pipeline for handwritten characters and drawn shapes, with exports for browser and edge inference. |
+| [**Master ML Repo**](https://github.com/mravariya/Master-ML-Repo) | End-to-end projects across classification, NLP, computer vision and local language models. |
+| [**VayuDrishti**](https://github.com/mravariya/VayuDrishti) | Air-quality forecasting, model comparison and interactive environmental data exploration. |
+| [**Data Dashboards**](https://github.com/mravariya/Data-Dashboards) | The Midnight Economy: notebooks, a Streamlit dashboard and data storytelling about India's night-time activity. |
+| [**Cambridge CS Teaching Toolkit**](https://github.com/mravariya/Computer-Science-Teaching-Tool) | 12 interactive tools for IGCSE and A Level: logic gates, algorithms, trace tables and more. |
+
+## ◎ Where that perspective comes from
+
+- **AI data quality · Deccan AI via Thakur School of Global Education** · Oct 2025–Nov 2026  
+  Paid voice-to-text annotation, tagging, and prompt/reply checks for accuracy and content quality.
+- **Cambridge classrooms · Ryan Global School** · Jun 2025–present  
+  Lower Secondary, IGCSE, AS & A Level CS, ICT and IT; CAIE/AP/SAT exam administration and teacher-development workshops.
+- **Curriculum building · Thakur School of Global Education** · May 2024–Jun 2025  
+  Computer science, web development, robotics, IoT, AI and ML.
+- **Quality systems · DHL Global Forwarding** · Dec 2018–Aug 2021  
+  Process Associate → Senior Quality Analyst; SOPs, process migration and workflow automation.
+- **Builder communities · MLH & Devfolio**  
+  MLH logistics, hackathon staffing and student mentoring (Aug 2021–May 2024); Devfolio operations for workshops and hackathons with Google and other partners (Jul–Dec 2024).
+
+## ∑ Learning, deliberately
+
+| Path | Detail |
+| :--- | :--- |
+| **BITS Pilani** | M.Sc. Data Science & AI · **January 2027 cohort** — upcoming |
+| **TCET · University of Mumbai** | B.Voc AI & Data Science · **9.48/10 CGPA** |
+| **IIT Guwahati** | Credit-linked Data Science program · **7.82 CGPA** |
+| **Takshashila** | Graduate Certificate in Public Policy · **Grade A** |
+
+**Professional learning:** Google AI Essentials · Google Generative AI learning path · Cambridge CICTL 5881 · Cambridge 0478 & 9618 marking · IB DP Category 1
+
+**Communities:** SAIBSA · MISA · FOSS United  
+**Languages:** English · Hindi · Gujarati · Marathi
+
+## ◇ On GitHub
+
+[![Mahesh's GitHub activity statistics](https://github-readme-stats.vercel.app/api?username=mravariya&show_icons=true&hide_rank=true&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&bg_color=0f172a)](https://github.com/mravariya?tab=repositories)
+
+---
+
+<div align="center">
+
+**Working on AI data quality, applied ML or learning tools?**  
+[Let's connect on LinkedIn →](https://www.linkedin.com/in/mravariya/)
+
+</div>
