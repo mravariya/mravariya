@@ -16,7 +16,7 @@ Mumbai, India · [LinkedIn](https://www.linkedin.com/in/mravariya/) · [Explore 
 
 ---
 
-My work moves between training data, Python notebooks and Cambridge classrooms. I check what a model gets right, build the pieces that help explain why, and turn difficult ideas into things students can try for themselves.
+My work moves between Cambridge classrooms, training data and Python notebooks. I turn difficult ideas into things students can try for themselves, and check what a model gets right. The next chapter builds on that foundation: from classrooms and data to ML engineering and, over time, research.
 
 ## ◈ A few things the work has led to
 
@@ -31,6 +31,17 @@ My work moves between training data, Python notebooks and Cambridge classrooms. 
 Cambridge AS & A Level Computer Science teaching resources — the public classroom repository at the centre of my education work.
 
 Alongside it: [interactive Cambridge teaching tools](https://github.com/mravariya/Computer-Science-Teaching-Tool), a [pseudocode interpreter](https://github.com/mravariya/pseudocode), and experiments that connect ML fundamentals with usable applications.
+
+## → The next chapter · a roadmap, not a victory lap
+
+These are targets I am working toward — not completed milestones.
+
+| Horizon | What I plan to build toward |
+| :--- | :--- |
+| **Now · in progress** | Build [**CS9618**](https://github.com/mravariya/CS9618) into a complete open classroom for Cambridge International AS & A Level Computer Science, covering **all 20 syllabus topics**. |
+| **January 2027** | Begin the **M.Sc. in Data Science & AI at BITS Pilani**, with the January 2027 cohort. |
+| **2027 · target** | Aim to contribute through **Google Summer of Code**; prepare for the **March 2027 application window**. |
+| **Long game** | Build a research path toward a **technical PhD in machine learning**. |
 
 ## ⌘ Open the projects, not just the résumé
 
